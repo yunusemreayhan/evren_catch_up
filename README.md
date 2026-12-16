@@ -28,6 +28,9 @@ from `~/.config/evren/keys.env` in `~/.bashrc.user`.
 30 10 * * * ~/repos/evren_catch_up/evren-sync-models >> ~/repos/evren_catch_up/sync.log 2>&1
 ```
 
+## Docs
+- `EVREN_platform_api_reference.md` — full EVREN platform API reference (endpoints, keys, workflows: dataset upload, training, GPU reservation).
+
 ## Note
 `~/.config/opencode/opencode.jsonc` is the newer v2-schema file (`providers`) and does not
 contain an evren provider currently; only `opencode.json` is updated.
