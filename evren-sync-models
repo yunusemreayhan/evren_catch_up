@@ -1,0 +1,6 @@
+#!/bin/bash
+# Daily refresh of the "evren" provider model list in ~/.config/opencode/opencode.json
+# from https://evren-llmapi.ssyz.org.tr/v1/models. Crontab: 30 10 * * *
+set -euo pipefail
+cd "$(dirname "$(readlink -f "$0")")"
+exec python3 ./sync_evren_models.py

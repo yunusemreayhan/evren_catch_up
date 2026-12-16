@@ -1,0 +1,5 @@
+sync.log
+*.bak-*
+__pycache__/
+*.key
+keys.env
